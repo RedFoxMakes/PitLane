@@ -4,7 +4,48 @@
 
 Six cars race across your Mac desktop in a 15-round season. Watch the field from above, follow the closest battles, or pick a driver and decide when to push, save tires or pit before the rain.
 
-![Race beside the cherry blossoms and Ferris wheel](race.jpg)
+![Race beside the cherry blossoms and Ferris wheel](race.gif)
+
+## From pole to the finish
+
+Optional qualifying sets the grid by fastest lap. Add a formation lap or go straight to the five red lights. Follow position, laps, tire condition and stops on the live leaderboard. The next round starts automatically after the results.
+
+| Qualifying | Race classification |
+| :---: | :---: |
+| ![Fastest laps](Qualifying.jpg) | ![Checkered flag and results](Results.jpg) |
+
+## Three laps left. Do you push?
+
+Click a car and open **🏁 → 指挥 # · 驾驶与进站**. The other five drivers still make their own calls.
+
+| Mode | Speed | Tire wear | When to use it |
+| --- | ---: | ---: | --- |
+| 全力进攻 · Attack | +6% | +40% | Close a gap at higher incident risk |
+| 正常行驶 · Normal | Baseline | Baseline | Watch the forecast and the car ahead |
+| 保胎 · Conserve | −4% | −30% | Stretch the stint until rain arrives |
+
+These modifiers apply before weather, tire condition and damage. Deploy ERS when you need a burst of speed. Check tire temperatures, radio messages and the rain forecast before choosing a stop lap and compound.
+
+## Pit wall
+
+| Three cars, three boxes | Tires only or a new front wing? |
+| :---: | :---: |
+| ![Cars passing occupied stalls](pit.gif) | ![Repair time comparison](repair.gif) |
+
+Cars can ghost past occupied stalls to reach a free box. An exclamation mark warns of damage. Compare projected time loss and rejoin position before trading a longer stop for restored cornering speed. Unserved 5- or 10-second collision penalties count toward the final result.
+
+## Explore all 15 circuits
+
+[![Season circuit atlas](tracks.jpg)](tracks.jpg)
+
+<details>
+<summary>Watch the cable car, Ferris wheel, turbines and lighthouse</summary>
+
+![Trackside scenery in motion](scenery.gif)
+
+</details>
+
+Images are from development builds. The split screens illustrate pit decisions and scenery details.
 
 ## Get started
 
